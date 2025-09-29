@@ -8,10 +8,6 @@ function App() {
   const [progress, setProgress] = useState('')
   const [error, setError] = useState('')
 
-  const API_URL = window.location.hostname === 'localhost' 
-    ? 'http://localhost:8000' 
-    : `https://${window.location.hostname.replace('-5000', '-8000')}`
-
   const handleDownload = async () => {
     if (!playlistUrl.trim()) {
       setError('Por favor, insira uma URL válida da playlist')
@@ -24,7 +20,7 @@ function App() {
 
     try {
       const response = await axios.post(
-        `${API_URL}/download`,
+        '/api/download',
         { url: playlistUrl },
         {
           responseType: 'blob',

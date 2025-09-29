@@ -7,7 +7,8 @@ This is a YouTube playlist downloader application that allows users to download 
 - Configured FastAPI endpoint at `/download` for playlist processing
 - Integrated yt-dlp with FFmpeg for high-quality MP3 conversion (320kbps)
 - Created React UI with progress tracking and download functionality
-- Fixed API URL configuration for Replit hosted environment
+- Fixed API communication using Vite proxy to route `/api` requests to backend port 8000
+- Configured `allowedHosts: true` in Vite for Replit domain compatibility
 - Configured both backend (port 8000) and frontend (port 5000) workflows
 - Added automatic temporary file cleanup after 5 seconds
 
