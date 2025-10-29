@@ -3,8 +3,4 @@ uvicorn[standard]==0.31.0
 yt-dlp==2024.8.6
 aiofiles==24.1.0
 python-multipart==0.0.12
-aiofiles
-fastapi
-python-multipart
-uvicorn[standard]
-yt-dlp
+gunicorn
