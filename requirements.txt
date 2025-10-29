@@ -3,4 +3,6 @@ uvicorn[standard]==0.31.0
 yt-dlp==2024.8.6
 aiofiles==24.1.0
 python-multipart==0.0.12
-gunicorn
+pydantic==2.12.3
+requests==2.32.5
+gunicorn==21.2.0
